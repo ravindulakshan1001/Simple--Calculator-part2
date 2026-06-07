@@ -7,7 +7,7 @@ int main() {
 
     do {
         printf("================================\n");
-        printf("       Simple Calculator        \n");
+        printf("       Simple Calcur        \n");
         printf("================================\n\n");
 
         printf("Enter first number  : ");
